@@ -1,0 +1,3 @@
+[build]
+  command = "rm -rf site && (unzip -oq fixdesk-dist.zip -d site || python3 -m zipfile -e fixdesk-dist.zip site)"
+  publish = "site"
